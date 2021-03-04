@@ -1,5 +1,5 @@
 - Subtitles and audio selection (when enabled by Orange)
-- Channel groups (see [there](https://assistance.orange.fr/medias/woopic/files/content/download/872695/22589279/version/2/file))/pds_ze_040221_v2.pdf)
+- Channel groups (see [there](https://assistance.orange.fr/medias/woopic/files/content/download/872695/22589279/version/2/fil/pds_ze_040221_v2.pdf))
 - Orange login integration
 - Add French translations
 - Automation
