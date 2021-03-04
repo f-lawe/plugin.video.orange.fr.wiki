@@ -1,6 +1,4 @@
-* EPG data generation from Orange API
-* Subtitle selection
-* Audio selection
-* Kodi 19 support
-* IPTV Manager integration
+* Subtitles and audio selection (when enabled by Orange)
 * Orange login integration
+* Add French translations
+* Automation
