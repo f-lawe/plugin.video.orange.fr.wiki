@@ -5,6 +5,7 @@
 
 ### Technical
 - Automation
+- Use Kodi settings to set epg period load
 
 ### Later
 - Subtitles and audio selection (when enabled by Orange)
