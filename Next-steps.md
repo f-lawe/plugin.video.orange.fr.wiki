@@ -1,11 +1,14 @@
 ### Features
-- Add French i18n
 - Orange login integration
 - Orange Replay
 
 ### Technical
+- Routing addon dependency issue
 - Automation
-- Use Kodi settings to set epg period load
+- DRM system detection from platform
+
+### Documentation
+- Install process (+FR)
 
 ### Later
 - Subtitles and audio selection (when enabled by Orange)
