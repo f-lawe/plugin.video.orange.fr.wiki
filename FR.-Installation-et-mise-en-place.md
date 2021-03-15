@@ -1,4 +1,3 @@
-## Avertissements
 Cette extension ne fonctionne pour le moment que sous Kodi 19, en France et depuis une connexion Orange. Pour le support d'autres opérateurs, n'hésitez pas à proposer votre implémentation ! Par ailleurs, le visionnage des chaînes payantes n'a pas été testé. Enfin, le choix des langues et des sous-titres n'est pas disponible, en raison de limitations du côté d'Orange. 
 
 ## Installation
