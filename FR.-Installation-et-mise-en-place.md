@@ -1,5 +1,5 @@
 ## Avertissements
-Cette extension ne fonctionne pour le moment que sous Kodi 19, en France et depuis une connexion Orange. Pour le support d'autres opérateurs, n'hésitez pas à proposer votre implémentation ! Par ailleurs, le visionnage des chaînes payantes n'a pas été testé pour le moment. Enfin, le choix des langues et des sous-titres n'est pas disponible, en raison de limitations du côté d'Orange. 
+Cette extension ne fonctionne pour le moment que sous Kodi 19, en France et depuis une connexion Orange. Pour le support d'autres opérateurs, n'hésitez pas à proposer votre implémentation ! Par ailleurs, le visionnage des chaînes payantes n'a pas été testé. Enfin, le choix des langues et des sous-titres n'est pas disponible, en raison de limitations du côté d'Orange. 
 
 ## Installation
 Il faut au préalable installer la version Matrix de l'extension [script.module.routing](https://mirrors.kodi.tv/addons/matrix/script.module.routing/script.module.routing-0.2.3+matrix.zip). Installez ensuite de la même façon l'[archive ZIP](https://github.com/BreizhReloaded/plugin.video.orange.fr/archive/master.zip) de la [dernière version](https://github.com/BreizhReloaded/plugin.video.orange.fr/releases/latest).
