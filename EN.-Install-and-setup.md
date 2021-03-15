@@ -1,4 +1,3 @@
-## Disclaimers
 This addon works at the moment only under Kodi 19, from France using an internet connexion provided by Orange. For other provider support, feel free to push your implementation! Moreover, paid channel viewing has not been tested. Finally, due to Orange limitations, it's not possible to select the audio language nor to activate subtitles
 
 ## Install
